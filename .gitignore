@@ -24,3 +24,5 @@ supabase/seed_local_*.sql
 # Editor
 .vscode/
 .idea/
+
+.vercel
